@@ -7,7 +7,7 @@ I am a Software Engineer and Data Scientist building AI-powered mobile apps (Rea
 - 🌟 Participant in the **Aspire Leaders Program**
 
 ## 🌐 Socials & Portfolio:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sourceharris)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/huzaifaharis)
 [![Web Portfolio](https://img.shields.io/badge/Web_Portfolio-%2338AFBB.svg?logo=netlify&logoColor=white)](https://huzaifaharis.netlify.app/)
 [![FilmHex](https://img.shields.io/badge/FilmHex-Portfolio-%23000000.svg?logo=vercel&logoColor=white)](https://filmhex.com)
 
