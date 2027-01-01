@@ -8,7 +8,7 @@ I'm a Software Engineering graduate (BS, KUST) building AI and ML projects in Py
 - **SpaceX Falcon 9 Landing Prediction**: my IBM Data Science capstone. [Code](https://github.com/huzaifaharris/spacex-falcon9-capstone)
 
 ### 🏆 Recent Achievements:
-- 🎓 **BSc in Software Engineering** from KUST
+- 🎓 **BS in Software Engineering** from KUST
 - 🤖 **DeepLearning.AI Machine Learning Specialization** & **IBM Data Science Professional Certificate**
 - 🌟 Participant in the **Aspire Leaders Program**
 
